@@ -1,4 +1,4 @@
-#Executive Decision Report & Capstone Presentation
+Executive Decision Report & Capstone Presentation
 
 Project Overview
 
